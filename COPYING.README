@@ -1,8 +1,13 @@
-This code is licensed as follows:
-- most code is licensed under the GPL 3-or-later
-- some (copypasted) code is licensed under the LGPL 3-or-later
+This project (aislopriot) is an unofficial Rust/egui fork of GNOME AisleRiot.
 
-The whole of aisleriot as an aggregated work is distributed under
-GPL 3-or-later.
+The code and assets are licensed as follows:
+- The Rust/egui frontend (src/, build.rs) and Scheme game scripts (games/*.scm)
+  are licensed under the GNU GPL 3.0 or later (see LICENSE / COPYING.GPL3).
+- The embedded s7 Scheme interpreter (csrc/s7.c, csrc/s7.h) by Bill Schottstaedt
+  is licensed under the 0BSD license.
+- Card decks in cards/ are licensed under various free licenses (GPL-3.0-or-later,
+  LGPL-3.0-or-later, CC0, CC-BY 3.0/4.0, OFL 1.1, DejaVu, Public Domain) as
+  documented in cards/README.* and the corresponding COPYING.* files.
 
-The documentation is licensed under GFDL 1.1-or-later.
+The whole of aislopriot as an aggregated work is distributed under the
+GNU General Public License v3.0 or later (GPL-3.0-or-later).
